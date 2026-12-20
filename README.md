@@ -6,15 +6,15 @@ Open `index.html` or visit the live page, prop your phone where you can see it, 
 
 ## The starter workout
 
-- Warm-up: 3 minutes easy shadowboxing
+- Warm-up: 5 minutes guided — walk + arm circles, shoulder rolls + torso turns, shadow 1-2, bounce + easy shadowboxing, light bag taps
 - Round 1: 1-2 (Jab - Cross)
 - Round 2: 1-2-3 (Jab - Cross - Lead Hook)
 - Round 3: 1-1-2 (Double Jab - Cross)
 - Round 4: 2-3-2 (Cross - Lead Hook - Cross)
 - 1 minute rest between rounds
-- Cooldown: 2 minutes easy shadowboxing and stretching
+- Cooldown: 2 minutes guided — easy shadowboxing, chest opener, shoulder stretch, walk + breathe
 
-Total: about 22 minutes. Keep power at 50-60% while learning form.
+Total: about 24 minutes. Keep power at 50-60% while learning form.
 
 ## Features
 
