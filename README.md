@@ -20,7 +20,8 @@ Total: about 24 minutes. Keep power at 50-60% while learning form.
 
 - Animated coach that demonstrates each punch in the combo
 - Round timer with progress bar and 10-second warning beeps
-- Optional voice callouts (browser speech synthesis)
+- Voice callouts (browser speech synthesis) plus hands-free voice commands for training with gloves on: "pause", "resume", "next", "skip phase", "time", "slow / normal / fast", "reset", "voice on / off" (tap Enable voice commands and allow the microphone before putting gloves on)
+- Glove backup: knuckle-tap the timer area to pause or resume, oversized buttons
 - Tempo control: Slow, Normal, Fast
 - Skip phase, pause, reset, fullscreen, space-bar control
 - Screen wake lock where the browser supports it
