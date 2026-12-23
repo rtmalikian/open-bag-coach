@@ -16,9 +16,22 @@ Open `index.html` or visit the live page, prop your phone where you can see it, 
 
 Total: about 24 minutes. Keep power at 50-60% while learning form.
 
+## Workout 2: Footwork
+
+Open the live page with `?workout=2`, or tap **Workout 2 · Footwork**. Same shape (5-minute warm-up, 4 rounds, cooldown, about 24 minutes) at 40-50% power and Slow tempo by default, built around foot positioning:
+
+- Warm-up: walk + arm circles, stance bounce, step in/out, pivot practice, light bag taps with step out
+- Round 1: 1-2-Out (Jab - Cross - Step Out)
+- Round 2: 1-1-2-Circle (Double Jab - Cross - Circle Left)
+- Round 3: 1-2-3-Out (Jab - Cross - Lead Hook - Step Out)
+- Round 4: 1-2-Slip-2-Out (Jab - Cross - Slip - Cross - Step Out)
+- Cooldown includes a calf stretch for the footwork load
+
+The stick-figure coach shows foot positioning two ways: the side-view legs step in on the jab, turn the rear heel on the cross, pivot the lead foot on the hook, bend at the knees on the slip, and step out rear-foot-first; and a top-down foot map under the coach shows both footprints (L lead, R rear) with arrows for every move. A FEET cue line under the coach states the foot instruction for the current punch. Say "workout two" or "workout one" to switch hands-free.
+
 ## Features
 
-- Animated coach that demonstrates each punch in the combo
+- Animated coach that demonstrates each punch in the combo, including leg and foot positioning, plus a top-down foot map with footprint arrows
 - Round timer with progress bar and 10-second warning beeps
 - Voice callouts (browser speech synthesis) plus hands-free voice commands for training with gloves on: "pause", "resume", "next", "skip phase", "time", "slow / normal / fast", "reset", "voice on / off" (tap Enable voice commands and allow the microphone before putting gloves on)
 - Glove backup: knuckle-tap the timer area to pause or resume, oversized buttons
