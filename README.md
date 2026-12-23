@@ -27,7 +27,7 @@ Open the live page with `?workout=2`, or tap **Workout 2 · Footwork**. Same sha
 - Round 4: 1-2-Slip-2-Out (Jab - Cross - Slip - Cross - Step Out)
 - Cooldown includes a calf stretch for the footwork load
 
-The stick-figure coach shows foot positioning two ways: the side-view legs step in on the jab, turn the rear heel on the cross, pivot the lead foot on the hook, bend at the knees on the slip, and step out rear-foot-first; and a top-down foot map under the coach shows both footprints (L lead, R rear) with arrows for every move. A FEET cue line under the coach states the foot instruction for the current punch. Say "workout two" or "workout one" to switch hands-free.
+The stick-figure coach shows foot positioning two ways: the side-view legs step in on the jab, turn the rear heel on the cross, pivot the lead foot on the hook, bend at the knees on the slip, and step out rear-foot-first; and a top-down foot map under the coach shows both footprints (L lead, R rear) with arrows for every move, drawn over a gym-style floor cross (right = step in, left = step out, up = circle left). A FEET cue line under the coach states the foot instruction for the current punch. Say "workout two" or "workout one" to switch hands-free.
 
 ## Features
 
