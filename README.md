@@ -33,6 +33,7 @@ The stick-figure coach shows foot positioning two ways: the side-view legs step 
 
 - Animated coach that demonstrates each punch in the combo, including leg and foot positioning, plus a top-down foot map with footprint arrows
 - Round timer with progress bar and 10-second warning beeps
+- Newcomer guide (on by default, toggleable with the Newcomer guide button or by saying "guide on / guide off"): before the workout starts the voice explains your stance and every move in that workout (jab, cross, hook, and in Workout 2 slip, step out, circle left) with an on-screen list and a Skip guide button; during each rest it explains the next round's combo; and during rounds it calls each punch or move as it comes ("Jab", "Cross", "Hook", "Step out") so you know when to throw. Turning the guide off returns to coach-only voice (rounds, cues, countdowns)
 - Voice callouts (browser speech synthesis) plus hands-free voice commands for training with gloves on: "pause", "resume", "next", "skip phase", "time", "slow / normal / fast", "reset", "voice on / off" (tap Enable voice commands and allow the microphone before putting gloves on)
 - Glove backup: knuckle-tap the timer area to pause or resume, oversized buttons
 - Tempo control: Slow, Normal, Fast
